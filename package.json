@@ -1,0 +1,24 @@
+{
+  "name": "my-express-app",
+  "version": "1.0.0",
+  "description": "A simple Express.js application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/e2e.test.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.1",
+    "dockerode": "^4.0.0",
+    "express-ws": "^5.0.2"
+  },
+  "devDependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}

@@ -1,0 +1,39 @@
+body {
+    font-family: "Consolas", "Courier New", monospace; /* Monospaced font for a terminal feel */
+    margin: 0;
+    padding: 0;
+    background-color: #222; /* Dark background */
+    color: #eee; /* Light text color */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #00AEEF; /* A bright, techy blue */
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 10px;
+    margin-bottom: 10px; /* Reduced margin */
+    font-size: 2em;
+    text-shadow: 0 0 5px #00AEEF;
+}
+
+#terminal {
+    width: 95vw; /* Viewport width */
+    height: 85vh; /* Viewport height, leaving some space for the header */
+    margin: 0 auto 15px auto; /* Centered, with some bottom margin */
+    padding: 10px; /* Padding inside the terminal div */
+    border: 1px solid #00AEEF; /* Border matching the h1 color */
+    box-shadow: 0 0 10px rgba(0, 174, 239, 0.5); /* Glow effect */
+    background-color: #111; /* Slightly different dark for terminal background */
+}
+
+/* Ensure xterm itself has a transparent background to see #terminal's background */
+.xterm {
+    height: 100% !important; /* Override xterm's inline style if necessary */
+}
+.xterm-viewport {
+    background-color: transparent !important;
+}
